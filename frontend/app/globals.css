@@ -1,0 +1,3 @@
+@import "./dashboard.css";
+:root{--ink:#202826;--muted:#7d8985;--line:#edf0ed;--green:#398168;--page:#f7f8f6}*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:var(--page);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,input,textarea,select{font:inherit}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #a3d3bf;outline-offset:2px}button{color:inherit}
+
