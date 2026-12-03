@@ -40,6 +40,10 @@ npm run dev
 
 Open <http://localhost:3000>. The API defaults to SQLite and seeds fictional store policies and sample conversations. Set `DATABASE_URL` to a PostgreSQL DSN to use PostgreSQL. Copy `backend/.env.example` to `backend/.env` for local settings. To enable paid AI requests, add `OPENAI_API_KEY` and optionally `OPENAI_MODEL` to the backend environment. No API key is required for grounded demo mode.
 
+## Public browser demo
+
+When the API is unavailable, the dashboard uses a synthetic help center and conversation inbox saved in the visitor's browser. Replies quote matching approved articles and show their sources; visitors can add articles, create conversations, rate replies, and resolve threads. This mode does not call an AI service or send data to the Python API. Use synthetic content only. The full FastAPI application remains available through the local setup above.
+
 ## Checks
 
 ```sh
